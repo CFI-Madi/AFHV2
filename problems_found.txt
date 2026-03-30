@@ -1,0 +1,3 @@
+Line 1809:     narrative:`The student pilot, cleared for solo cross-country, arrived at the destination airport with a reported crosswind component of 10–14 knot
+Line 1905:     narrative:`Aircraft 1 (PA-28-140) announced final for Runway 23 on CTAF. Aircraft 2 (C-172) was holding short Runway 23. Aircraft 2 announced "tak
+Line 2001:     narrative:`The pilot departed for a night cross-country flight along the coastal plain of North Carolina. Pre-departure weather showed coastal fog

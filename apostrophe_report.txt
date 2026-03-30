@@ -1,0 +1,54 @@
+Total suspect lines: 52
+
+Line   212 [it's           ]:   <!-- VERTICAL axis (yaw) - shown as circle/arc since it's perpendicular -->
+Line   571 [aircraft's     ]:     {id:'q_ch2_2',question:'An aircraft's annual inspection is required every:',options:['12 flight hours','12 calendar months','100 flight hours','24
+Line   668 [plane's        ]:         <p>Both Vx and Vy are published in your POH for your specific aircraft. They change with altitude: Vy decreases and Vx increases with altitude
+Line   682 [aircraft's     ]:     {id:'q_ch3_6',question:'In a banked turn, stall speed increases because:',options:['Engine power decreases in turns','The higher load factor requi
+Line   683 [aircraft's     ]:     {id:'q_ch3_7',question:'Best rate of climb (Vy) produces:',options:['Maximum altitude gain per unit of horizontal distance flown','Maximum altitud
+Line   687 [doesn't        ]:     {id:'q_ch3_11',question:'An airplane at 45° bank in a level turn requires approximately what percentage more lift than in straight-and-level fligh
+Line   688 [pilot's        ]:     {id:'q_ch3_12',question:'The purpose of trim is:',options:['To adjust engine power for cruise','To remove sustained control pressure, allowing the
+Line   691 [aircraft's     ]:     {id:'q_ch3_15',question:'Why does Vx (best angle of climb) become less important and Vy more useful as the aircraft climbs higher?',options:['At a
+Line   806 [aircraft's     ]:     {id:'q_ch5_8',question:'An accelerated stall can occur at airspeeds above normal 1-g stall speed because:',options:['High-speed airflow is turbule
+Line   807 [aircraft's     ]:     {id:'q_ch5_9',question:'Stall buffet felt through the airframe just before the stall break is caused by:',options:['Engine vibration at high AoA s
+Line   935 [aircraft's     ]:     {id:'q_ch6_11',question:'Vx and Vy both change with altitude. Which correctly describes their behavior?',options:['Both increase with altitude unt
+Line   936 [aircraft's     ]:     {id:'q_ch6_12',question:'The correct flap configuration for a short-field takeoff in a PA-28 type aircraft is:',options:['No flaps — flaps increas
+Line  1032 [aircraft's     ]:     {id:'q_ch7_1',question:'The primary training objective of ground reference maneuvers is to develop the ability to:',options:['Maintain precise air
+Line  1046 [student's      ]:     {id:'q_ch7_15',question:'The LOC-I risk specific to ground reference maneuvers (that is not equally present in stall training) is:',options:['High
+Line  1121 [aircraft's     ]:   <li><strong>In crosswind:</strong> Upwind vortex may drift back over the runway — land past the generating aircraft's touchdown point</li>
+Line  1129 [don't          ]:   <li>Don't extend downwind or S-turn excessively to create spacing — if spacing is inadequate, go around</li>
+Line  1171 [aircraft's     ]:      options:['Rise above the aircraft's flight path','Remain at the altitude they were generated','Sink and move outward from the flight path','Dissi
+Line  1172 [aircraft's     ]:      correct:2, explanation:'Wingtip vortices sink at approximately 300–500 fpm and drift outward from the aircraft's flight path. They can persist se
+Line  1189 [don't          ]:      options:['Assume the pattern is clear and proceed','Still visually scan for other aircraft — radios can fail or some pilots don't communicate','O
+Line  1290 [aircraft's     ]: <p>Always verify current values in your specific aircraft's POH. These are typical values:</p>
+Line  1327 [it's           ]: <p>PA-28-140 demonstrated crosswind component: <span class="data-tag">17 knots</span> (check your specific POH). This is demonstrated, not limiting — 
+Line  1352 [don't          ]:   <li>Firm touchdown — don't float; a prolonged flare costs distance</li>
+Line  1376 [you're         ]: <div class="callout">💡 <strong>Key mental image:</strong> On soft-field landing, you're trying to "fly" the nose gear onto the surface rather than let
+Line  1378 [don't          ]: <p>Keep the aircraft moving — don't come to a complete stop on soft ground unless necessary (you may not be able to get moving again). Taxi on firm po
+Line  1408 [don't          ]: <p><strong>Recovery for small bounce (1–2 ft, adequate airspeed):</strong> Hold landing attitude, let aircraft settle, continue. Don't add back pressu
+Line  1499 [it's           ]:      correct:1, explanation:'A forward slip dramatically increases descent rate without increasing airspeed — it's the correct tool when high on base 
+Line  1605 [what's         ]:   <li><strong>Select landing area</strong> — What's ahead and reachable?</li>
+Line  1611 [don't          ]: <div class="callout">🔑 <strong>Restart attempt:</strong> Yes, attempt a restart — but don't fixate on it. If the engine doesn't restart within a few s
+Line  1633 [can't          ]:   <li>Better to be high — you can always slip or use flaps; you can't add altitude</li>
+Line  1636 [don't          ]: <div class="warn-callout">⚡ <strong>Flaps strategy:</strong> Don't commit to full flaps until landing is assured. With partial flaps you can still cha
+Line  1666 [doesn't        ]: <p>At non-towered airports (KJQF): use light gun signals from aircraft (signal light from rotating beacon) or just land normally — the airport doesn't
+Line  1670 [you're         ]: <div class="fact-box"><span style="font-size:24px">⚠️</span><div><strong>CO is insidious:</strong> It impairs judgment before you realize you're impai
+Line  1809 [student's      ]:     narrative:`The student pilot, cleared for solo cross-country, arrived at the destination airport with a reported crosswind component of 10–14 knot
+Line  1810 [student's      ]:     probableCause:'Failure to maintain adequate directional control during the landing rollout in gusting crosswind conditions. Contributing factor: s
+Line  1879 [aircraft's     ]:       'The PA-28-140 burns ~8–9 gph at 75% power — know your aircraft's specific fuel burn and always verify pre-flight'
+Line  1905 [aircraft's     ]:     narrative:`Aircraft 1 (PA-28-140) announced final for Runway 23 on CTAF. Aircraft 2 (C-172) was holding short Runway 23. Aircraft 2 announced "tak
+Line  2001 [aircraft's     ]:     narrative:`The pilot departed for a night cross-country flight along the coastal plain of North Carolina. Pre-departure weather showed coastal fog
+Line  2011 [pilot's        ]:        options:['It only occurs in turbulent conditions','The pilot's vestibular system creates compelling physical sensations of coordinated flight t
+Line  2847 [you're         ]:   <li><strong>Cognitive stage:</strong> You are consciously thinking about every input. Control movements are deliberate and often awkward. Flying fee
+Line  2866 [don't          ]:   <li><strong>Anti-authority:</strong> "Don't tell me what to do." Rules and regulations are seen as obstacles. <em>Antidote: Follow the rules — they 
+Line  2868 [won't          ]:   <li><strong>Invulnerability:</strong> "It won't happen to me." Underestimating risk because accidents always happen to others. <em>Antidote: It coul
+Line  2870 [what's         ]:   <li><strong>Resignation:</strong> "What's the use?" Giving up control when things go wrong. <em>Antidote: I am not helpless — I can make a differenc
+Line  2874 [you're         ]: <p>Situational awareness (SA) is knowing what is happening around you at all times — where you are, where you're going, what the aircraft is doing, an
+Line  3046 [aircraft's     ]: <p>Energy management is the heart of precision flying. Every maneuver — from takeoff to touchdown — is an exercise in controlling the aircraft's total
+Line  3070 [don't          ]: <div class="callout">&#128161; <strong>On the back side of the power curve:</strong> Power must be increased to maintain altitude as speed decreases. 
+Line  3076 [pilot's        ]: <p>Slow flight training develops the pilot's feel for the aircraft at the margins of the flight envelope. It is performed at approach-to-landing airsp
+Line  3264 [doesn't        ]: <p>Night flying begins with understanding how the human eye works — and doesn't work — in darkness. The physiology of vision directly dictates techniq
+Line  3272 [you're         ]:   <li><strong>Cones (~6 million, concentrated in the fovea):</strong> Provide color and detail vision in daylight (photopic vision). Nearly useless in
+Line  3299 [it's           ]:   <li><strong>Position lights (nav lights):</strong> Red (left wingtip), green (right wingtip), white (tail). Required sunset to sunrise. "Red right r
+Line  3493 [governor's     ]:   <li><strong>Propeller (blue):</strong> Controls RPM by setting the governor's target. Think of it as the "speed" of the engine.</li>
+Line  3541 [aircraft's     ]: <p>Know your aircraft's emergency extension procedure before every flight — not when you need it.</p>
+Line  3735 [don't          ]: <p>Many light twin accidents involve pilots attempting to continue a climb after engine failure when the aircraft cannot maintain altitude — resulting

@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import pdfplumber; print\\(''pdfplumber ok''\\)\")",
+      "Bash(python3 -c \"import pypdf; print\\(''pypdf ok''\\)\")",
+      "Bash(python3 -c \"import PyPDF2; print\\(''PyPDF2 ok''\\)\")",
+      "Bash(python3 -c \"import fitz; print\\(''fitz/pymupdf ok''\\)\")",
+      "Bash(python3:*)",
+      "Bash(python build_part4.py)",
+      "Bash(python build_part5.py)",
+      "Bash(python build_part6.py)",
+      "Bash(python build_part7.py)",
+      "Bash(python build_part8.py)",
+      "Bash(grep:*)",
+      "Bash(python build_part9.py)",
+      "Bash(python build_part10.py)",
+      "Bash(python fix_escapes.py build_part10.py)",
+      "Bash(python fix_escapes.py build_part11.py)",
+      "Bash(python build_part11.py)",
+      "Bash(python build_part12.py)",
+      "Bash(python:*)"
+    ]
+  }
+}
